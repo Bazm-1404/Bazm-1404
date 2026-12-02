@@ -55,9 +55,9 @@ A few projects I’m proud of will be highlighted here as my portfolio grows.
 
 The best way to reach me is through [GitHub](https://github.com/Bazm-1404). Add your preferred professional contact or social profile below when ready:
 
-- **Email:** `[your professional email]`
-- **LinkedIn:** `[your LinkedIn profile URL]`
-- **Portfolio:** `[your website or portfolio URL]`
+- **Email:** `mzaherakbari363@gmail.com`
+- **LinkedIn:** `www.linkedin.com/in/m-zahir-akbari786`
+- **Portfolio:** `https://bazm.site.je`
 
 ---
 
