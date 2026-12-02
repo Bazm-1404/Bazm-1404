@@ -2,9 +2,11 @@
 
 # Mohammad Zahir Akbari
 
-### Software Engineer · CVM & Telecommunications · Data Science & Analytics
+### Software Engineer | Data Science & Analytics
 
-**I build practical software, explore data for useful insight, and bring a creative perspective shaped by Persian/Dari literature.**
+**CVM Product Assistant at Afghan Wireless Communication Company (AWCC)**
+
+I build practical software, explore data for useful insight, and bring a creative perspective shaped by Persian/Dari literature.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Bazm--1404-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bazm-1404)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m-zahir-akbari786)
@@ -19,15 +21,15 @@
 
 ## About Me
 
-I am a **Software Engineering graduate from Kabul University**, a **Software Engineer**, and a data science professional. I currently work as a **CVM Product Assistant at Afghan Wireless Communication Company (AWCC)**, bringing together telecommunications, customer analytics, product work, and data-informed problem-solving.
+I am a **Software Engineering graduate from Kabul University**, a **Software Engineer**, and a data science professional. My work in telecommunications brings together customer value management, product work, customer analytics, and data-informed problem-solving.
 
-I enjoy turning ideas into practical applications, simplifying workflows with technology, and exploring data for meaningful insights. My interests include application development, data science, machine learning, and technology-driven solutions. Beyond technology, Persian/Dari poetry, literature, creative writing, and calligraphy are important parts of who I am.
+I enjoy turning ideas into practical applications, simplifying workflows with technology, and exploring data for meaningful insights. My interests include application development, data science, machine learning, and technology-driven solutions. Persian/Dari poetry, literature, creative writing, and calligraphy are important parts of my life beyond technology.
 
 ## Professional Experience
 
 ### CVM Product Assistant · Afghan Wireless Communication Company (AWCC)
 
-Telecommunications and customer value management are central to my current professional work. Areas associated with my role include:
+My current work sits at the intersection of telecom products, customer value, and analytics. Areas I work around include:
 
 - **Customer Value Management (CVM)**
 - **Telecom product and offer management**
@@ -81,17 +83,94 @@ Areas of interest: data analysis and exploration, data cleaning and transformati
 
 ---
 
-## Projects & Featured Repository
+## Selected Projects
 
-I checked the public repositories under **[Bazm-1404](https://github.com/Bazm-1404)** and featured the project with inspectable source and a clear use case. Repository descriptions below are based on its code; the project does not currently have a README.
+A few things I’ve built across automation, web applications, and software development.
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### NMD / NMV Slab Filter
 
-A Python desktop utility with a Tkinter interface for filtering comma-delimited text records by a selected numeric field. It supports less-than and range filters, lets users choose an output format, and reports processing progress.
+A Python desktop tool for filtering large comma-delimited text files by a numeric column, with range options, output choices, and processing progress.
 
-**Technologies:** Python · Tkinter · threading
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Tkinter](https://img.shields.io/badge/Tkinter-2C5BB4?style=flat-square)
 
-[![View repository](https://img.shields.io/badge/View_repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bazm-1404/NMD-NMV-Slab-Filter)
+[View repository →](https://github.com/Bazm-1404/NMD-NMV-Slab-Filter)
+
+</td>
+<td width="50%" valign="top">
+
+### Swift Note
+
+A browser-based notes and task manager with search, filters, tags, priorities, and local browser storage—no backend required.
+
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![Tailwind_CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+[View repository →](https://github.com/M-Zahir-Akbari/Swift-Note)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Electricity Bill Splitter
+
+A bilingual English and Dari web app that calculates electricity usage and costs across multiple units and can generate a PDF report.
+
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+[View repository →](https://github.com/M-Zahir-Akbari/Electricity-Bill-Splitter) · [Live app](https://electricity-bill-splitter.vercel.app)
+
+</td>
+<td width="50%" valign="top">
+
+### Pure JS Chess
+
+A browser chess game with legal move checks, check and checkmate detection, pawn promotion, and draw detection.
+
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![Tailwind_CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+[View repository →](https://github.com/M-Zahir-Akbari/pure-js-chess) · [Play online](https://pure-js-chess.vercel.app)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### University-Class Management System
+
+A PHP and MySQL application with teacher and student logins, separate dashboards, and tools for managing student, teacher, and subject records.
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+[View repository →](https://github.com/M-Zahir-Akbari/Php-Login-System-MySQL-Crud-operations)
+
+</td>
+<td width="50%" valign="top">
+
+### BMI Insight
+
+A responsive BMI calculator that validates height and weight input, handles unit values, and displays a BMI category.
+
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+[View repository →](https://github.com/M-Zahir-Akbari/BMI-Index) · [Live app](https://bmi-index-xi.vercel.app)
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -105,7 +184,7 @@ My personal poetry website is a space dedicated to Persian/Dari poetry and liter
 
 <div align="center">
 
-[![Visit Barga-e Dard](https://img.shields.io/badge/Explore_Barga--e--Dard-7656C9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bazm.site.je)
+[![Explore Barga-e Dard](https://img.shields.io/badge/Explore_Barga--e--Dard-7656C9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bazm.site.je)
 
 </div>
 
