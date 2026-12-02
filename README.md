@@ -15,7 +15,7 @@
 
 I’m a software engineer and data science professional interested in creating practical, dependable technology—from well-designed applications and APIs to data workflows that surface meaningful insights.
 
-I enjoy working across the full problem-solving process: understanding a need, exploring and preparing data, designing a solution, building it, and improving it based on results. I value clear communication, thoughtful engineering, and continuous learning.
+I enjoy working across the full problem-solving process: understanding a need, exploring and preparing data, designing a solution, building it, and improving it based on results. I value clear communication, thoughtful documentation, and collaboration as much as the technical work itself.
 
 ## What I work on
 
@@ -55,9 +55,9 @@ A few projects I’m proud of will be highlighted here as my portfolio grows.
 
 The best way to reach me is through [GitHub](https://github.com/Bazm-1404). Add your preferred professional contact or social profile below when ready:
 
-- **Email:** `mzaherakbari363@gmail.com`
-- **LinkedIn:** `www.linkedin.com/in/m-zahir-akbari786`
-- **Portfolio:** `https://bazm.site.je`
+- **Email:** [mzaherakbari363@gmail.com](mailto:mzaherakbari363@gmail.com)
+- **LinkedIn:** [Mohammad Zahir Akbari](https://www.linkedin.com/in/m-zahir-akbari786)
+- **Portfolio:** [bazm.site.je](https://bazm.site.je)
 
 ---
 
