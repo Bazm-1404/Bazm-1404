@@ -2,13 +2,16 @@
 
 # Mohammad Zahir Akbari
 
-### Software Engineer | Data Science & Analytics | Technology Enthusiast
+### Software Engineer · CVM & Telecommunications · Data Science & Analytics
 
-**Building practical software, transforming data into insights, and expressing creativity through technology and literature.**
+**I build practical software, explore data for useful insight, and bring a creative perspective shaped by Persian/Dari literature.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-M--Zahir--Akbari-181717?style=for-the-badge&logo=github)](https://github.com/M-Zahir-Akbari)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/m-zahir-akbari786)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Barga--e--Dard-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bazm.site.je)
+[![GitHub](https://img.shields.io/badge/GitHub-Bazm--1404-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bazm-1404)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m-zahir-akbari786)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mzaherakbari363@gmail.com)
+[![Barga-e Dard](https://img.shields.io/badge/Poetry-Barga--e--Dard-7656C9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bazm.site.je)
+
+**Software Engineering** &nbsp;·&nbsp; **Telecom CVM** &nbsp;·&nbsp; **Data & Analytics** &nbsp;·&nbsp; **Poetry & Literature**
 
 </div>
 
@@ -16,54 +19,34 @@
 
 ## About Me
 
-I am a Software Engineering graduate from **Kabul University**, currently working as a **CVM Product Assistant at Afghan Wireless Communication Company (AWCC)**.
+I am a **Software Engineering graduate from Kabul University**, a **Software Engineer**, and a data science professional. I currently work as a **CVM Product Assistant at Afghan Wireless Communication Company (AWCC)**, bringing together telecommunications, customer analytics, product work, and data-informed problem-solving.
 
-My interests and professional experience span software engineering, data science, application development, and technology-driven problem-solving.
+I enjoy turning ideas into practical applications, simplifying workflows with technology, and exploring data for meaningful insights. My interests include application development, data science, machine learning, and technology-driven solutions. Beyond technology, Persian/Dari poetry, literature, creative writing, and calligraphy are important parts of who I am.
 
-I enjoy turning ideas into practical applications, building tools that simplify complex workflows, exploring data to discover meaningful insights, and continuously expanding my technical knowledge.
+## Professional Experience
 
-My professional experience in the telecommunications industry has also given me exposure to customer analytics, campaign management, customer behavior, and data-driven decision-making.
+### CVM Product Assistant · Afghan Wireless Communication Company (AWCC)
 
-Beyond technology, I have a strong interest in Persian/Dari poetry, literature, creative writing, and calligraphy.
+Telecommunications and customer value management are central to my current professional work. Areas associated with my role include:
 
-### My Professional Focus
+- **Customer Value Management (CVM)**
+- **Telecom product and offer management**
+- **Campaign management and optimization**
+- **Customer segmentation and targeting**
+- **Subscriber behavior analysis**
+- **Revenue and performance analytics**
+- **Data-driven decision-making**
+- **Business and technical problem-solving**
 
-- Software Engineering & Application Development
-- Data Science, Analytics & Visualization
-- Machine Learning & Intelligent Solutions
-- Web Development & API Integration
-- Data Processing & Automation
-- Technology & Product Development
+### Education
 
----
-
-## Education & Experience
-
-**Education**
-
-🎓 Bachelor's Degree in Software Engineering  
-Kabul University
-
-**Professional Experience**
-
-💼 CVM Product Assistant  
-Afghan Wireless Communication Company (AWCC)
-
-Areas of professional involvement:
-
-- Customer Value Management (CVM)
-- Telecom Product and Offer Management
-- Campaign Management and Optimization
-- Customer Segmentation and Targeting
-- Subscriber Behavior and Revenue Analysis
-- Data Reporting and Performance Monitoring
-- Business and Technical Problem-Solving
+**Bachelor's Degree in Software Engineering** · Kabul University
 
 ---
 
-## Technical Skills
+## Technical Skills & Interests
 
-### Programming Languages
+### Programming
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
@@ -82,19 +65,12 @@ Areas of professional involvement:
 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Scikit--Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
-Areas of interest:
+Areas of interest: data analysis and exploration, data cleaning and transformation, visualization, statistical analysis, machine learning, and predictive modeling.
 
-- Data Analysis and Exploration
-- Data Cleaning and Transformation
-- Data Visualization
-- Statistical Analysis
-- Machine Learning
-- Predictive Modeling
-
-### Databases, Tools & Platforms
+### Tools & Platforms
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -105,65 +81,33 @@ Areas of interest:
 
 ---
 
-## Featured Projects
+## Projects & Featured Repository
 
-Here are some projects demonstrating my interests in software development, practical applications, and problem-solving.
+I checked the public repositories under **[Bazm-1404](https://github.com/Bazm-1404)** and featured the project with inspectable source and a clear use case. Repository descriptions below are based on its code; the project does not currently have a README.
 
-### 1. Swift Note
+### NMD / NMV Slab Filter
 
-**A Note-Taking & Task Management Application**
+A Python desktop utility with a Tkinter interface for filtering comma-delimited text records by a selected numeric field. It supports less-than and range filters, lets users choose an output format, and reports processing progress.
 
-A responsive web application for managing notes and tasks with search, filtering, tagging, priorities, and browser-based data persistence.
+**Technologies:** Python · Tkinter · threading
 
-**Technologies:** HTML, Tailwind CSS, JavaScript, LocalStorage.
-
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github)](https://github.com/M-Zahir-Akbari/Swift-Note)
-
-### 2. University-Class Management System
-
-**PHP & MySQL Web Application**
-
-A database-driven university management application with authentication and separate teacher/student interfaces.
-
-Features include student, teacher, and subject management, database operations, and role-based dashboards.
-
-**Technologies:** PHP, MySQL, HTML, CSS, JavaScript.
-
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github)](https://github.com/M-Zahir-Akbari/Php-Login-System-MySQL-Crud-operations)
-
-### 3. Calculator
-
-A programming project demonstrating fundamental application logic and mathematical operations.
-
-**Technology:** C++
-
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github)](https://github.com/M-Zahir-Akbari/Calculator)
-
-### 4. My Card
-
-A programming project demonstrating basic application development.
-
-**Technology:** C++
-
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github)](https://github.com/M-Zahir-Akbari/my_card)
+[![View repository](https://img.shields.io/badge/View_repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bazm-1404/NMD-NMV-Slab-Filter)
 
 ---
 
-## Beyond Code | Poetry & Creativity
+## Beyond Code · Poetry & Creativity
 
-Technology is an important part of my life, but creativity is another.
+Technology is a major part of my life, and so is creativity. I have a deep interest in **Persian/Dari poetry, literature, creative writing, and calligraphy**. I see technology as a way to build and solve, and literature as a way to explore and express.
 
-I have a deep interest in Persian/Dari poetry, literature, creative writing, and calligraphy.
+### Barga-e Dard · برگ درد
 
-I believe technology and creativity can complement each other: one helps build solutions, while the other provides new ways to express ideas and perspectives.
+My personal poetry website is a space dedicated to Persian/Dari poetry and literary expression—a meeting point for words, emotion, and creativity.
 
-### Barga-e Dard | برگ درد
+<div align="center">
 
-My personal poetry website, dedicated to Persian/Dari poetry and literary expression.
+[![Visit Barga-e Dard](https://img.shields.io/badge/Explore_Barga--e--Dard-7656C9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bazm.site.je)
 
-**A digital space for poetry, emotions, and words.**
-
-[![Visit Website](https://img.shields.io/badge/Visit_Barga--e--Dard-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bazm.site.je)
+</div>
 
 ---
 
@@ -181,11 +125,13 @@ My personal poetry website, dedicated to Persian/Dari poetry and literary expres
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=M-Zahir-Akbari&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Bazm-1404&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub profile statistics for Bazm-1404" />
+&nbsp;&nbsp;
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bazm-1404&layout=compact&theme=tokyonight&hide_border=true" alt="Most-used languages for Bazm-1404" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=M-Zahir-Akbari&layout=compact&theme=tokyonight&hide_border=true" />
+<br />
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=M-Zahir-Akbari&theme=tokyonight&hide_border=true" />
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=Bazm-1404&theme=tokyonight&hide_border=true" alt="Contribution streak for Bazm-1404" />
 
 </div>
 
@@ -193,14 +139,14 @@ My personal poetry website, dedicated to Persian/Dari poetry and literary expres
 
 ## Let's Connect
 
-I am interested in connecting with developers, data professionals, technology enthusiasts, and creative minds.
+I welcome connecting with developers, data professionals, telecommunications and product practitioners, technology enthusiasts, and creative minds.
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/M-Zahir-Akbari)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m-zahir-akbari786)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mzaherakbari363@gmail.com)
-[![Website](https://img.shields.io/badge/Website-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bazm.site.je)
+[![GitHub](https://img.shields.io/badge/GitHub-Bazm--1404-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bazm-1404)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m-zahir-akbari786)
+[![Email](https://img.shields.io/badge/Email-mzaherakbari363%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mzaherakbari363@gmail.com)
+[![Website](https://img.shields.io/badge/Website-Barga--e--Dard-7656C9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bazm.site.je)
 
 </div>
 
@@ -208,8 +154,8 @@ I am interested in connecting with developers, data professionals, technology en
 
 <div align="center">
 
-*Building with logic. Exploring with curiosity. Expressing through creativity.*
+*Building with logic · Exploring with curiosity · Expressing through creativity*
 
-**Thanks for visiting my profile!**
+**BAZM is a name I hold dear; 1404 marks the year I created this account in the Solar Hijri calendar.**
 
 </div>
