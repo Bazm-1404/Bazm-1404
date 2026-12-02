@@ -170,6 +170,24 @@ A responsive BMI calculator that validates height and weight input, handles unit
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### Telecom Dump Offer-Wise TG & Taker Counter
+
+A Python desktop application for processing large telecom CSV dumps and counting unique MSISDN takers by campaign, offer, and selected filters. Includes distinct-value lookup, manual filtering, SQLite-backed processing, and CSV export.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Tkinter](https://img.shields.io/badge/Tkinter-2C5BB4?style=flat-square)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+[View repository →](https://github.com/Bazm-1404/Telecom-Dump-Offer-Wise-TG-Taker-Counter) · [Latest release v1.0.0](https://github.com/Bazm-1404/Telecom-Dump-Offer-Wise-TG-Taker-Counter/releases/tag/v1.0.0)
+
+</td>
+<td width="50%" valign="top">
+
+</td>
+</tr>
 </table>
 
 ---
