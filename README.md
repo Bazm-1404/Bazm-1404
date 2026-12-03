@@ -224,7 +224,7 @@ My personal poetry website is a space dedicated to Persian/Dari poetry and liter
 
 ## 📈 GitHub Insights
 
-*A live snapshot of my public GitHub activity. These community-maintained cards update independently and may occasionally be unavailable or rate-limited.*
+*A live snapshot of public GitHub activity. Cards update independently and may occasionally be unavailable or rate-limited.*
 
 <div align="center">
 
@@ -255,7 +255,31 @@ My personal poetry website is a space dedicated to Persian/Dari poetry and liter
 
 </div>
 
-> **About rankings:** the percentile badge above is a GitHub-wide estimate from the stats-card service, not an official GitHub rank. GitHub does not provide a verified public leaderboard of Afghan contributors or committers, so I’m not displaying a country rank that could be misleading. For a live view of public developers who list Afghanistan as their location, explore [GitHub users in Afghanistan](https://github.com/search?q=location%3AAfghanistan&type=users).
+### 🇦🇫 Afghanistan Developer Landscape — Last 12 Months
+
+<div align="center">
+
+| Lens | Approximate public view | What it measures |
+|:---:|:---|:---|
+| 👥 Followers | [Afghanistan users](https://github.com/search?q=location%3AAfghanistan&type=users) | Public follower ranking among users who identify Afghanistan as a location |
+| 🌐 Location coverage | [Afghanistan GitHub profiles](https://github.com/search?q=location%3AAfghanistan&type=users&s=followers&o=desc) | Profiles describing Afghanistan or an Afghan city in their public location |
+| 🔥 Activity | [Recent Afghanistan activity](https://github.com/search?q=location%3AAfghanistan&type=users) | Public activity available through GitHub profile and repository views |
+| 🗓️ Rolling period | 12 months | The calendar window used for a live ranking should end at today |
+
+</div>
+
+**Ranking method inspired by the supplied analytic:**
+
+```text
+1. Discover GitHub users, ordered by public followers.
+2. Keep users whose public location is Afghanistan or an Afghan location.
+3. Keep profiles with no more than 4 recorded locations.
+4. Limit public contributions to the configured yearlyLimit.
+5. Rank eligible users by contributions over the last 12 months.
+6. Return the leading 256 profiles.
+```
+
+> **Data caveat:** GitHub does not publish an official public “Afghan commiters rank,” and `locations` is not a standard public GitHub user field. GitHub REST/Search data provides public location and follower metadata, while meaningful 12-month contribution totals require GitHub’s contribution GraphQL or another approved collection pipeline. Country ranks shown in this README are therefore not claimed as official. The profile cards above are live public signals, and the links provide a transparent source for users who list Afghanistan in their location.
 
 ---
 
