@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101114">
+  <meta name="description" content="Mohammad Zahir Akbari — software engineer, data enthusiast, telecom product professional, and lover of Persian/Dari literature.">
+  <title>Mohammad Zahir Akbari — Notes & Work</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{color-scheme:dark;--bg:#101114;--panel:#17181d;--panel2:#1d1e24;--ink:#f2eee7;--muted:#a19da0;--line:#303037;--gold:#e5b866;--lav:#b8a4e8;--green:#a6c5a1;--mono:'DM Mono',monospace;--sans:'DM Sans',sans-serif;--serif:'Playfair Display',Georgia,serif;scroll-behavior:smooth}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.65}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}.wrap{width:min(1120px,calc(100% - 48px));margin:auto}.eyebrow{font:12px var(--mono);letter-spacing:.13em;text-transform:uppercase;color:var(--gold)}
+    header{position:sticky;top:0;z-index:5;background:rgba(16,17,20,.88);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.07)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font:600 16px var(--serif);letter-spacing:.02em}.brand span{color:var(--gold)}nav{display:flex;gap:28px;align-items:center}nav a{font-size:13px;color:var(--muted);transition:color .2s}nav a:hover,nav a.active{color:var(--ink)}.nav-contact{border:1px solid var(--line);padding:8px 14px;border-radius:4px;color:var(--ink)}
+    .hero{position:relative;overflow:hidden;padding:108px 0 90px;border-bottom:1px solid var(--line)}.hero:before{content:'';position:absolute;width:480px;height:480px;right:-110px;top:-150px;background:radial-gradient(circle,rgba(184,164,232,.13),transparent 68%);pointer-events:none}.hero-grid{display:grid;grid-template-columns:1.4fr .6fr;gap:60px;align-items:center;position:relative}.hero h1{font:600 clamp(48px,7vw,86px)/1.04 var(--serif);letter-spacing:-.04em;margin:19px 0 22px;max-width:780px}.hero h1 em{font-weight:500;color:var(--gold)}.lede{color:#c3bfc0;font-size:17px;max-width:620px;line-height:1.8}.hero-actions{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}.button{display:inline-flex;align-items:center;gap:10px;padding:12px 17px;border-radius:4px;background:var(--gold);color:#171410;font-size:13px;font-weight:700;transition:transform .2s,background .2s}.button:hover{transform:translateY(-2px);background:#f0ca82}.button.secondary{background:transparent;color:var(--ink);border:1px solid var(--line)}.button.secondary:hover{border-color:var(--gold)}.hero-note{padding:27px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(255,255,255,.035),transparent);border-radius:8px}.hero-note .mark{font:600 55px/.9 var(--serif);color:var(--lav)}.hero-note p{font:17px/1.6 var(--serif);color:#d8d1d2;margin:20px 0}.hero-note small{font:11px var(--mono);letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+    section{padding:86px 0;border-bottom:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:34px}.section-head h2{font:500 clamp(31px,4vw,47px)/1.15 var(--serif);margin:8px 0 0;letter-spacing:-.025em}.section-head p{max-width:420px;color:var(--muted);font-size:14px;margin:0}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px}.about-copy p{color:#c5c1c2;margin:0 0 17px}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact{padding:18px;background:var(--panel);border:1px solid var(--line);border-radius:5px}.fact span{display:block;color:var(--muted);font:10px var(--mono);text-transform:uppercase;letter-spacing:.1em;margin-bottom:7px}.fact strong{font-weight:500;font-size:14px}
+    .work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.work-card{position:relative;min-height:290px;padding:24px;background:var(--panel);border:1px solid var(--line);border-radius:6px;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}.work-card:hover{transform:translateY(-4px);border-color:#655b49}.card-top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font:11px var(--mono)}.card-icon{width:38px;height:38px;border:1px solid var(--line);display:grid;place-items:center;border-radius:50%;font-size:17px;color:var(--gold)}.work-card h3{font:500 22px/1.25 var(--serif);margin:23px 0 9px}.work-card p{color:var(--muted);font-size:13px;margin:0 0 22px}.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto}.tag{font:10px var(--mono);padding:5px 8px;border:1px solid var(--line);border-radius:3px;color:#c5c0c1}.card-link{position:absolute;inset:0}.card-link:focus-visible{outline-offset:5px}
+    .journal{background:linear-gradient(180deg,rgba(184,164,232,.035),transparent)}.journal-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.journal-card{padding:25px;border:1px solid var(--line);background:var(--panel);border-radius:5px;min-height:190px;display:flex;flex-direction:column}.journal-card .eyebrow{color:var(--lav);font-size:10px}.journal-card h3{font:500 23px var(--serif);margin:13px 0 8px}.journal-card p{font-size:13px;color:var(--muted);margin:0}.journal-card a{margin-top:auto;padding-top:18px;font:11px var(--mono);color:var(--gold)}.journal-card a:hover{text-decoration:underline}
+    .stack{display:flex;gap:10px;flex-wrap:wrap}.stack span{padding:10px 13px;background:var(--panel);border:1px solid var(--line);border-radius:4px;color:#cfcbcb;font-size:12px}.connect{padding:72px 0}.connect-box{padding:42px;background:var(--panel);border:1px solid var(--line);border-radius:7px;display:flex;align-items:center;justify-content:space-between;gap:30px}.connect h2{font:500 38px var(--serif);margin:8px 0}.connect p{color:var(--muted);margin:0}.connect-links{display:flex;gap:10px;flex-wrap:wrap}.connect-links a{font:11px var(--mono);padding:10px 13px;border:1px solid var(--line);border-radius:4px;color:var(--ink)}.connect-links a:hover{border-color:var(--gold);color:var(--gold)}footer{padding:24px 0;color:var(--muted);font:11px var(--mono)}.footer-inner{display:flex;justify-content:space-between;gap:15px}.backtop{color:var(--gold)}
+    @media(max-width:800px){.hero-grid{grid-template-columns:1fr;gap:34px}.hero-note{max-width:470px}.work-grid{grid-template-columns:1fr 1fr}.about-grid{gap:32px}.connect-box{align-items:flex-start;flex-direction:column}}
+    @media(max-width:580px){.wrap{width:min(100% - 32px,1120px)}.nav{height:62px}nav{gap:14px}nav a{font-size:11px}nav a:nth-child(2){display:none}.nav-contact{padding:7px 10px}.hero{padding:76px 0 65px}.hero h1{font-size:54px}.lede{font-size:15px}.hero-note{padding:21px}.section{padding:65px 0}section{padding:65px 0}.section-head{display:block}.section-head p{margin-top:15px}.about-grid,.work-grid,.journal-grid{grid-template-columns:1fr}.facts{gap:9px}.fact{padding:14px}.work-card{min-height:250px}.connect-box{padding:26px}.connect h2{font-size:32px}.footer-inner{flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Mohammad Zahir Akbari home">MZA<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a><a href="#work">Selected work</a><a href="#journal">Journal</a><a href="#contact" class="nav-contact">Say hello ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Software · Data · Words</div>
+          <h1>Building useful things.<br><em>Finding the story.</em></h1>
+          <p class="lede">I’m Mohammad Zahir Akbari — a software engineer and data enthusiast working in telecom product management. I like turning complex problems into practical tools, and leaving room for poetry along the way.</p>
+          <div class="hero-actions"><a class="button" href="#work">Explore my work <span aria-hidden="true">↓</span></a><a class="button secondary" href="mailto:mzaherakbari363@gmail.com">Get in touch <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <aside class="hero-note" aria-label="A note about this website">
+          <div class="mark">“</div>
+          <p>A personal corner for the work I build, the ideas I explore, and the words I keep close.</p>
+          <small>Kabul · Afghanistan</small>
+        </aside>
+      </div>
+    </section>
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head"><div><div class="eyebrow">A little about me</div><h2>At the crossroads<br>of logic & feeling.</h2></div><p>Curious by nature, practical by profession, and always learning something new.</p></div>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>I’m a Software Engineering graduate from Kabul University. Today, I work as a CVM Product Assistant at Afghan Wireless Communication Company (AWCC), where customer value, telecom products, campaigns, and analytics meet.</p>
+            <p>Outside that work, I build software to simplify everyday workflows and explore data for useful insight. Persian/Dari poetry, literature, and creative writing bring a different kind of perspective to how I see the world.</p>
+            <p>This site is my notebook on the open web: a home for selected projects, occasional field notes, and the things I’m learning.</p>
+          </div>
+          <div class="facts" aria-label="Profile details">
+            <div class="fact"><span>Now</span><strong>CVM Product Assistant · AWCC</strong></div>
+            <div class="fact"><span>Studied</span><strong>Software Engineering · Kabul University</strong></div>
+            <div class="fact"><span>Exploring</span><strong>Data, automation & machine learning</strong></div>
+            <div class="fact"><span>Always close</span><strong>Persian/Dari poetry & literature</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="work">
+      <div class="wrap">
+        <div class="section-head"><div><div class="eyebrow">Selected projects</div><h2>Small tools, real problems.</h2></div><p>A selection of applications across data processing, productivity, and everyday problem-solving.</p></div>
+        <div class="work-grid">
+          <article class="work-card"><a class="card-link" href="https://github.com/Bazm-1404/Telecom-Dump-Offer-Wise-TG-Taker-Counter" target="_blank" rel="noreferrer" aria-label="View Telecom Dump Offer-Wise TG & Taker Counter on GitHub"></a><div class="card-top"><span>01 / DATA TOOL</span><span class="card-icon">⌁</span></div><h3>Telecom Dump Offer-Wise TG & Taker Counter</h3><p>A desktop app for processing telecom CSV dumps and counting unique takers by campaign, offer, and selected filters.</p><div class="tags"><span class="tag">Python</span><span class="tag">SQLite</span><span class="tag">Tkinter</span></div></article>
+          <article class="work-card"><a class="card-link" href="https://github.com/Bazm-1404/NMD-NMV-Slab-Filter" target="_blank" rel="noreferrer" aria-label="View NMD / NMV Slab Filter on GitHub"></a><div class="card-top"><span>02 / AUTOMATION</span><span class="card-icon">↗</span></div><h3>NMD / NMV Slab Filter</h3><p>A Python desktop tool for filtering large text files by a numeric column, with range options and processing progress.</p><div class="tags"><span class="tag">Python</span><span class="tag">Tkinter</span><span class="tag">Files</span></div></article>
+          <article class="work-card"><a class="card-link" href="https://github.com/M-Zahir-Akbari/Swift-Note" target="_blank" rel="noreferrer" aria-label="View Swift Note on GitHub"></a><div class="card-top"><span>03 / PRODUCTIVITY</span><span class="card-icon">✳</span></div><h3>Swift Note</h3><p>A browser-based notes and task manager with search, filters, tags, priorities, and local browser storage.</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">HTML</span><span class="tag">Tailwind CSS</span></div></article>
+          <article class="work-card"><a class="card-link" href="https://electricity-bill-splitter.vercel.app" target="_blank" rel="noreferrer" aria-label="Open Electricity Bill Splitter"></a><div class="card-top"><span>04 / WEB APP</span><span class="card-icon">⌂</span></div><h3>Electricity Bill Splitter</h3><p>A bilingual English and Dari web app that calculates electricity use and cost across multiple units and generates a PDF report.</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">Bilingual</span><span class="tag">PDF</span></div></article>
+          <article class="work-card"><a class="card-link" href="https://pure-js-chess.vercel.app" target="_blank" rel="noreferrer" aria-label="Play Pure JS Chess"></a><div class="card-top"><span>05 / FOR FUN</span><span class="card-icon">♞</span></div><h3>Pure JS Chess</h3><p>A browser chess game with legal move checks, checkmate detection, pawn promotion, and draw detection.</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">Game logic</span><span class="tag">Web</span></div></article>
+          <article class="work-card"><a class="card-link" href="https://bazm.site.je" target="_blank" rel="noreferrer" aria-label="Visit Barga-e Dard poetry website"></a><div class="card-top"><span>06 / LITERATURE</span><span class="card-icon">❋</span></div><h3>Barga-e Dard · برگ درد</h3><p>A personal space for Persian/Dari poetry and literary expression — where words, emotion, and creativity meet.</p><div class="tags"><span class="tag">Poetry</span><span class="tag">Dari</span><span class="tag">Creativity</span></div></article>
+        </div>
+      </div>
+    </section>
+    <section id="journal" class="journal">
+      <div class="wrap">
+        <div class="section-head"><div><div class="eyebrow">The journal</div><h2>Notes from the in-between.</h2></div><p>Ideas I return to, gathered where software, data, work, and creativity overlap.</p></div>
+        <div class="journal-grid">
+          <article class="journal-card"><div class="eyebrow">Data &amp; practice</div><h3>Making room for the signal</h3><p>On turning large, messy datasets into something people can use — and why clear questions matter as much as good tools.</p><a href="mailto:mzaherakbari363@gmail.com?subject=Notes%20on%20data">Start a conversation ↗</a></article>
+          <article class="journal-card"><div class="eyebrow">Code &amp; craft</div><h3>Useful software, thoughtfully made</h3><p>A continuing note on small applications, careful workflows, and solving the problem in front of you before adding more complexity.</p><a href="https://github.com/Bazm-1404" target="_blank" rel="noreferrer">Browse my GitHub ↗</a></article>
+          <article class="journal-card"><div class="eyebrow">Telecom &amp; people</div><h3>Products are for people</h3><p>Exploring how customer understanding, segmentation, and thoughtful campaigns can shape more relevant telecom experiences.</p><a href="https://www.linkedin.com/in/m-zahir-akbari786" target="_blank" rel="noreferrer">Connect on LinkedIn ↗</a></article>
+          <article class="journal-card"><div class="eyebrow">Poetry &amp; language</div><h3>Another way to pay attention</h3><p>Persian/Dari poetry reminds me that precision and feeling can live in the same line — and that not every useful insight is numerical.</p><a href="https://bazm.site.je" target="_blank" rel="noreferrer">Visit Barga-e Dard ↗</a></article>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="wrap">
+        <div class="section-head"><div><div class="eyebrow">Tools of the trade</div><h2>What I work with.</h2></div><p>Technologies and areas I use, build with, or am currently exploring.</p></div>
+        <div class="stack"><span>Python</span><span>Java</span><span>JavaScript</span><span>PHP</span><span>SQL</span><span>Laravel</span><span>Flutter</span><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span><span>MySQL</span><span>SQLite</span><span>Git &amp; GitHub</span><span>Linux</span><span>Docker</span><span>Data analytics</span><span>Machine learning</span></div>
+      </div>
+    </section>
+    <section class="connect" id="contact">
+      <div class="wrap connect-box">
+        <div><div class="eyebrow">Have a good idea?</div><h2>Let’s make something useful.</h2><p>Open to connecting with builders, data people, product thinkers, and creative minds.</p></div>
+        <div class="connect-links"><a href="mailto:mzaherakbari363@gmail.com">Email ↗</a><a href="https://www.linkedin.com/in/m-zahir-akbari786" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/Bazm-1404" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><span>© <span id="year">2026</span> Mohammad Zahir Akbari · Made with curiosity.</span><a class="backtop" href="#home">Back to top ↑</a></div></footer>
+  <script>
+    const year = document.getElementById('year');
+    year.textContent = new Date().getFullYear();
+    const links = [...document.querySelectorAll('nav a[href^="#"]')];
+    const sections = links.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          links.forEach(link => link.classList.toggle('active', link.getAttribute('href') === `#${entry.target.id}`));
+        }
+      });
+    }, { rootMargin: '-35% 0px -55% 0px' });
+    sections.forEach(section => observer.observe(section));
+  </script>
+</body>
+</html>
