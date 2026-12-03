@@ -11,7 +11,7 @@ I build practical software, explore data for useful insight, and bring a creativ
 [![GitHub](https://img.shields.io/badge/GitHub-Bazm--1404-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bazm-1404)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m-zahir-akbari786)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mzaherakbari363@gmail.com)
-[![Barga-e Dard](https://img.shields.io/badge/Poetry-Barga--e--Dard-7656C9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bazm.site.je)
+[![She’r-e Baran](https://img.shields.io/badge/Poetry-She%E2%80%99r--e--Baran-7656C9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bazm.site.je)
 
 **Software Engineering** &nbsp;·&nbsp; **Telecom CVM** &nbsp;·&nbsp; **Data & Analytics** &nbsp;·&nbsp; **Poetry & Literature**
 
@@ -21,9 +21,9 @@ I build practical software, explore data for useful insight, and bring a creativ
 
 ## About Me
 
-I am a **Software Engineering graduate from Kabul University**, a **Software Engineer**, and a data science professional. My work in telecommunications brings together customer value management, product work, customer analytics, and data-informed problem-solving.
+I am a **Software Engineering graduate from Kabul University**, a **Software Engineer**, and a data science professional. My work in telecommunications brings together customer value management, product strategy, campaign operations, segmentation, and data analysis. I also enjoy building applications that make practical problems easier to solve.
 
-I enjoy turning ideas into practical applications, simplifying workflows with technology, and exploring data for meaningful insights. My interests include application development, data science, machine learning, and technology-driven solutions. Persian/Dari poetry, literature, creative writing, and calligraphy are important parts of my life beyond technology.
+I enjoy turning ideas into practical applications, simplifying workflows with technology, and exploring data for meaningful insights. My interests include application development, data science, machine learning, creative writing, and the thoughtful use of technology.
 
 ## Professional Experience
 
@@ -175,7 +175,7 @@ A responsive BMI calculator that validates height and weight input, handles unit
 
 ### Telecom Dump Offer-Wise TG & Taker Counter
 
-A Python desktop application for processing large telecom CSV dumps and counting unique MSISDN takers by campaign, offer, and selected filters. Includes distinct-value lookup, manual filtering, SQLite-backed processing, and CSV export.
+A Python desktop application for processing large telecom CSV dumps and counting unique MSISDN takers by campaign, offer, and selected filters. It includes distinct-value lookup, manual filtering, SQLite storage, and Excel-style output support.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Tkinter](https://img.shields.io/badge/Tkinter-2C5BB4?style=flat-square)
@@ -194,15 +194,15 @@ A Python desktop application for processing large telecom CSV dumps and counting
 
 ## Beyond Code · Poetry & Creativity
 
-Technology is a major part of my life, and so is creativity. I have a deep interest in **Persian/Dari poetry, literature, creative writing, and calligraphy**. I see technology as a way to build and solve, and literature as a way to explore and express.
+Technology is a major part of my life, and so is creativity. I have a deep interest in **Persian/Dari poetry, literature, creative writing, and calligraphy**. I see technology as a way to build practical value while creativity gives my work another dimension.
 
-### Barga-e Dard · برگ درد
+### She’r-e Baran · شعر باران
 
 My personal poetry website is a space dedicated to Persian/Dari poetry and literary expression—a meeting point for words, emotion, and creativity.
 
 <div align="center">
 
-[![Explore Barga-e Dard](https://img.shields.io/badge/Explore_Barga--e--Dard-7656C9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bazm.site.je)
+[![Explore She’r-e Baran](https://img.shields.io/badge/Explore_She%E2%80%99r--e--Baran-7656C9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bazm.site.je)
 
 </div>
 
@@ -243,7 +243,7 @@ I welcome connecting with developers, data professionals, telecommunications and
 [![GitHub](https://img.shields.io/badge/GitHub-Bazm--1404-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bazm-1404)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m-zahir-akbari786)
 [![Email](https://img.shields.io/badge/Email-mzaherakbari363%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mzaherakbari363@gmail.com)
-[![Website](https://img.shields.io/badge/Website-Barga--e--Dard-7656C9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bazm.site.je)
+[![Website](https://img.shields.io/badge/Website-She%E2%80%99r--e--Baran-7656C9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bazm.site.je)
 
 </div>
 
