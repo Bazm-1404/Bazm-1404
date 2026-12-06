@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-hero.svg" width="100%" alt="Animated profile banner for Mohammad Zahir Akbari, Software Engineer and Data &amp; Analytics professional" />
+<img src="./assets/profile-hero.svg" width="100%" alt="Animated profile banner for Mohammad Zahir Akbari" />
 
 [![Primary GitHub](https://img.shields.io/badge/Primary_GitHub-m--zahir--akbari-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/m-zahir-akbari)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m-zahir-akbari786)
@@ -9,161 +9,217 @@
 
 </div>
 
-> **Primary GitHub account:** [m-zahir-akbari](https://github.com/m-zahir-akbari)  ·  You are viewing my separate `Bazm-1404` account.
+> **Primary GitHub account:** [m-zahir-akbari](https://github.com/m-zahir-akbari)  ·  This is my secondary `Bazm-1404` account.
 
-## At a glance
+## Profile in motion
 
 <table>
   <tr>
     <td width="50%" valign="top">
 
-### Product & telecom
+### Software engineering
 
-CVM, telecom product and offer management, campaign optimization, segmentation, and customer analytics at AWCC.
+Building practical applications, working across desktop and web technologies, and focusing on maintainable, user-centered solutions.
 
 </td>
     <td width="50%" valign="top">
 
-### Engineering & data
+### Telecom &amp; analytics
 
-Software Engineering graduate of Kabul University. Interested in application development, data analysis, machine learning, and predictive analytics.
+CVM strategy, campaign management, customer segmentation, subscriber behavior, and revenue and performance analysis at AWCC.
 
 </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
 
-### Building
+### Data &amp; insight
 
-Practical desktop and web applications, data-processing utilities, and software projects.
+Data cleaning, exploration, visualization, statistical thinking, machine learning, and predictive modeling.
 
 </td>
     <td width="50%" valign="top">
 
 ### Beyond code
 
-Persian/Dari poetry, literature, creative writing, and calligraphy.
+Persian/Dari poetry, literature, creative writing, and calligraphy. Exploring the meeting point of technology and human expression.
 
-[Visit She’r-e Baran →](https://bazm.site.je)
+[Explore She’r-e Baran →](https://bazm.site.je)
 
 </td>
   </tr>
 </table>
 
-## Work & education
+## Work &amp; education
 
-- **CVM Product Assistant — Afghan Wireless Communication Company (AWCC):** customer value management, offer configuration, campaign management, customer segmentation, subscriber behavior analysis, revenue and performance analytics.
-- **Bachelor’s Degree in Software Engineering — Kabul University.**
+<table>
+  <tr>
+    <td width="42%" valign="top">
 
-## Featured work
+### Current role
+
+**CVM Product Assistant**  
+Afghan Wireless Communication Company
+
+</td>
+    <td width="58%" valign="top">
+
+CVM, telecom offers, campaign optimization, customer targeting, subscriber behavior analysis, revenue reporting, and data-informed decisions.
+
+</td>
+  </tr>
+  <tr>
+    <td valign="top">
+
+### Education
+
+**B.Sc. Software Engineering**
+
+</td>
+    <td valign="top">
+
+Kabul University
+
+</td>
+  </tr>
+</table>
+
+## Technology toolkit
+
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,java,js,php,html,css,mysql&theme=dark" alt="Python, Java, JavaScript, PHP, HTML, CSS, and MySQL" />
+
+**Frameworks &amp; application tools**
+
+<img src="https://skillicons.dev/icons?i=laravel,flutter,dart,jupyter,git,github,vscode,docker,linux&theme=dark" alt="Laravel, Flutter, Dart, Jupyter, Git, GitHub, VS Code, Docker, and Linux" />
+
+</div>
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+
+### Languages
+
+Python · Java · JavaScript · PHP · SQL · HTML · CSS
+
+</td>
+    <td width="33%" valign="top">
+
+### Web &amp; apps
+
+Laravel · Flutter · responsive web interfaces · browser applications
+
+</td>
+    <td width="34%" valign="top">
+
+### Data &amp; tools
+
+Pandas · NumPy · Scikit-learn · Jupyter · MySQL · Git · Docker · Linux
+
+</td>
+  </tr>
+</table>
+
+## Featured projects
+
+<div align="center">
 
 <table>
   <tr>
     <td width="50%" valign="top">
 
-### Telecom Dump Offer-Wise TG &amp; Taker Counter
+### 01 · Telecom dump counter
 
-A Python desktop tool for processing telecom CSV dumps and counting unique MSISDN takers by campaign, offer, and selected filters.
+Processing large telecom dumps and counting offer-wise unique MSISDN takers.
 
-`Python` · `Tkinter` · `SQLite`
+<img src="https://skillicons.dev/icons?i=python&theme=dark" width="36" alt="Python" />
+<img src="https://img.shields.io/badge/Tkinter-Desktop_Utility-62517E?style=flat-square" alt="Tkinter desktop utility" />
+<img src="https://img.shields.io/badge/SQLite-Data_Store-547F91?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
 
-[Repository](https://github.com/Bazm-1404/Telecom-Dump-Offer-Wise-TG-Taker-Counter) · [Latest release](https://github.com/Bazm-1404/Telecom-Dump-Offer-Wise-TG-Taker-Counter/releases/latest)
-
-[![Stars](https://img.shields.io/github/stars/Bazm-1404/Telecom-Dump-Offer-Wise-TG-Taker-Counter?style=flat-square&label=stars)](https://github.com/Bazm-1404/Telecom-Dump-Offer-Wise-TG-Taker-Counter/stargazers)
+[Repository](https://github.com/Bazm-1404/Telecom-Dump-Offer-Wise-TG-Taker-Counter) · [Release](https://github.com/Bazm-1404/Telecom-Dump-Offer-Wise-TG-Taker-Counter/releases/latest)
 
 </td>
     <td width="50%" valign="top">
 
-### NMD / NMV Slab Filter
+### 02 · NMD / NMV Slab Filter
 
-A Python desktop utility for filtering large comma-delimited text files by a numeric column, with range options, output choices, and processing progress.
+Filtering large comma-delimited files by numeric ranges and producing practical output choices.
 
-`Python` · `Tkinter`
+<img src="https://skillicons.dev/icons?i=python&theme=dark" width="36" alt="Python" />
+<img src="https://img.shields.io/badge/Tkinter-Desktop_Utility-62517E?style=flat-square" alt="Tkinter desktop utility" />
 
-[View repository →](https://github.com/Bazm-1404/NMD-NMV-Slab-Filter)
-
-[![Stars](https://img.shields.io/github/stars/Bazm-1404/NMD-NMV-Slab-Filter?style=flat-square&label=stars)](https://github.com/Bazm-1404/NMD-NMV-Slab-Filter/stargazers)
+[Repository →](https://github.com/Bazm-1404/NMD-NMV-Slab-Filter)
 
 </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
 
-### Swift Note
+### 03 · Swift Note
 
-A responsive browser-based note and task manager with search, filters, tags, priorities, and offline persistence.
+A browser notes and task manager with search, tags, priorities, filters, and local persistence.
 
-`HTML` · `Tailwind CSS` · `JavaScript`
+<img src="https://skillicons.dev/icons?i=html,js&theme=dark" width="76" alt="HTML and JavaScript" />
+<img src="https://img.shields.io/badge/Tailwind-CSS-c8e8f4?style=flat-square&logo=tailwindcss&logoColor=31596a" alt="Tailwind CSS" />
 
-[View repository →](https://github.com/M-Zahir-Akbari/Swift-Note)
-
-[![Stars](https://img.shields.io/github/stars/M-Zahir-Akbari/Swift-Note?style=flat-square&label=stars)](https://github.com/M-Zahir-Akbari/Swift-Note/stargazers)
+[Repository](https://github.com/M-Zahir-Akbari/Swift-Note)
 
 </td>
     <td width="50%" valign="top">
 
-### Electricity Bill Splitter
+### 04 · Electricity Bill Splitter
 
-A bilingual English and Dari web app for calculating electricity use and cost across multiple units, with PDF report generation.
+A bilingual English / Dari utility for electricity usage and cost calculations.
 
-`HTML` · `CSS` · `JavaScript`
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" width="116" alt="HTML, CSS, and JavaScript" />
 
 [Repository](https://github.com/M-Zahir-Akbari/Electricity-Bill-Splitter) · [Live app](https://electricity-bill-splitter.vercel.app)
 
-[![Stars](https://img.shields.io/github/stars/M-Zahir-Akbari/Electricity-Bill-Splitter?style=flat-square&label=stars)](https://github.com/M-Zahir-Akbari/Electricity-Bill-Splitter/stargazers)
-
 </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
 
-### Pure JS Chess
+### 05 · Pure JS Chess
 
-A browser chess game with legal move checks, check and checkmate detection, pawn promotion, and draw detection.
+Browser chess with legal move checks, checkmate, promotion, and draw detection.
 
-`JavaScript` · `Tailwind CSS`
+<img src="https://skillicons.dev/icons?i=js&theme=dark" width="36" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Tailwind-CSS-c8e8f4?style=flat-square&logo=tailwindcss&logoColor=31596a" alt="Tailwind CSS" />
 
-[Repository](https://github.com/M-Zahir-Akbari/pure-js-chess) · [Play online](https://pure-js-chess.vercel.app)
-
-[![Stars](https://img.shields.io/github/stars/M-Zahir-Akbari/pure-js-chess?style=flat-square&label=stars)](https://github.com/M-Zahir-Akbari/pure-js-chess/stargazers)
+[Repository](https://github.com/M-Zahir-Akbari/pure-js-chess) · [Play](https://pure-js-chess.vercel.app)
 
 </td>
     <td width="50%" valign="top">
 
-### PHP Login &amp; MySQL CRUD
+### 06 · PHP &amp; MySQL CRUD
 
-A database-backed PHP login system with MySQL and CRUD operations.
+Database-backed login and CRUD application with separate application workflows.
 
-`PHP` · `MySQL`
+<img src="https://skillicons.dev/icons?i=php,mysql&theme=dark" width="76" alt="PHP and MySQL" />
 
-[View repository →](https://github.com/M-Zahir-Akbari/Php-Login-System-MySQL-Crud-operations)
-
-[![Stars](https://img.shields.io/github/stars/M-Zahir-Akbari/Php-Login-System-MySQL-Crud-operations?style=flat-square&label=stars)](https://github.com/M-Zahir-Akbari/Php-Login-System-MySQL-Crud-operations/stargazers)
+[Repository →](https://github.com/M-Zahir-Akbari/Php-Login-System-MySQL-Crud-operations)
 
 </td>
   </tr>
 </table>
 
-## Development interests
-
-**Programming:** Python · Java · JavaScript · PHP · SQL  
-**Web &amp; applications:** HTML · CSS · Laravel · Flutter  
-**Data:** Pandas · NumPy · Scikit-learn · Jupyter  
-**Tools:** MySQL · Git · GitHub · VS Code · Linux · Docker
-
-Current interests include practical desktop and web applications, data-processing automation, machine learning, predictive analytics, and thoughtful software design.
+</div>
 
 ## GitHub activity
 
 <div align="center">
 
-[![Repositories](https://img.shields.io/github/repositories/Bazm-1404?style=for-the-badge&label=public%20repositories&color=62517E)](https://github.com/Bazm-1404?tab=repositories)
-[![Followers](https://img.shields.io/github/followers/Bazm-1404?style=for-the-badge&label=followers&color=547F91)](https://github.com/Bazm-1404?tab=followers)
-[![Following](https://img.shields.io/badge/Following-View-64748B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bazm-1404?tab=following)
+[![Followers](https://img.shields.io/github/followers/Bazm-1404?style=for-the-badge&label=Followers&color=547F91&logo=github&logoColor=white)](https://github.com/Bazm-1404?tab=followers)
+[![Public repositories](https://img.shields.io/github/repos/Bazm-1404?style=for-the-badge&label=Public%20repositories&color=62517E&logo=github&logoColor=white)](https://github.com/Bazm-1404?tab=repositories)
 
 </div>
 
-GitHub activity is rendered on a profile-only, public-data basis. Third-party image cards may be cached or unavailable outside direct internet access or through some VPN/network configurations. The direct links below remain independent of those services.
+Some third-party cards depend on external image hosts and may be unavailable in restricted networks or through certain VPN configurations. GitHub links below provide direct, account-native fallbacks.
 
 <div align="center">
 
@@ -185,25 +241,33 @@ GitHub activity is rendered on a profile-only, public-data basis. Third-party im
 
 </div>
 
-[Public repositories](https://github.com/Bazm-1404?tab=repositories) · [Contribution calendar](https://github.com/Bazm-1404) · [Public activity](https://github.com/Bazm-1404?tab=activity)
-
-## Verified milestones
-
-- **Released v1.0.0** of [Telecom Dump Offer-Wise TG &amp; Taker Counter](https://github.com/Bazm-1404/Telecom-Dump-Offer-Wise-TG-Taker-Counter/releases/tag/v1.0.0).
-- **Published live web applications:** [Electricity Bill Splitter](https://electricity-bill-splitter.vercel.app) and [Pure JS Chess](https://pure-js-chess.vercel.app).
-- **Maintains projects across two GitHub accounts:** [Bazm-1404](https://github.com/Bazm-1404?tab=repositories) and [m-zahir-akbari](https://github.com/m-zahir-akbari?tab=repositories).
-
-## Poetry &amp; creative work
-
-**She’r-e Baran · شعر باران** is my personal poetry and literary-expression website.
-
 <div align="center">
 
-[![Visit She’r-e Baran](https://img.shields.io/badge/Visit-She%E2%80%99r--e--Baran-7357A6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bazm.site.je)
+[![Contribution calendar](https://img.shields.io/badge/Contribution-calendar-24292f?style=flat-square&logo=github&logoColor=white)](https://github.com/Bazm-1404)
+[![Public repositories](https://img.shields.io/badge/Public-repositories-62517E?style=flat-square&logo=github&logoColor=white)](https://github.com/Bazm-1404?tab=repositories)
+[![Public activity](https://img.shields.io/badge/Public-activity-547F91?style=flat-square&logo=github&logoColor=white)](https://github.com/Bazm-1404?tab=activity)
 
 </div>
 
-## Connect
+## Milestones
+
+- **v1.0.0 released** for [Telecom Dump Offer-Wise TG &amp; Taker Counter](https://github.com/Bazm-1404/Telecom-Dump-Offer-Wise-TG-Taker-Counter/releases/tag/v1.0.0).
+- **Live web applications published:** [Electricity Bill Splitter](https://electricity-bill-splitter.vercel.app) and [Pure JS Chess](https://pure-js-chess.vercel.app).
+- **Projects span both accounts:** [Bazm-1404](https://github.com/Bazm-1404?tab=repositories) and [m-zahir-akbari](https://github.com/m-zahir-akbari?tab=repositories).
+
+## Poetry &amp; creativity
+
+<div align="center">
+
+### She’r-e Baran · شعر باران
+
+A personal space for Persian/Dari poetry and literary expression.
+
+[![Visit the poetry website](https://img.shields.io/badge/Visit-She%E2%80%99r--e--Baran-7357A6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bazm.site.je)
+
+</div>
+
+## Let’s connect
 
 <div align="center">
 
