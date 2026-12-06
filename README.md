@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌷 Mohammad Zahir Akbari
+# Mohammad Zahir Akbari
 
 ### Software Engineer · Data Science & Analytics
 
